@@ -1,0 +1,230 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav {
+    display: flex;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+  }
+  
+  nav a:hover {
+    background-color: #555;
+  }
+  
+  
+  .user {
+    margin-left: auto;
+  }
+  div.user{
+    color: #30475e;
+    background-color: #75cfb8;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+  }
+  div.user a{
+    color: #30475e;
+  }
+  div.user{
+    color: #30475e;
+    background-color: #75cfb8;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+  }
+  div.user a{
+    color: #30475e;
+  }
+  
+  .cover {
+    text-align: center;
+    background-color: #f2f2f2;
+  }
+  /* Styles for "Add to Cart" links */
+.add-to-cart-link {
+    color: white; /* Link color */
+    text-decoration: none; /* Remove underline */
+  }
+  
+  .add-to-cart-link:hover {
+    color: white; /* Change color on hover */
+  }
+
+  .welcome-msg {
+    text-align: center;
+    background-color: red;
+    color: white;
+    padding: 10px 0;
+    margin: 0; /* Remove margin */
+  }
+  
+  
+  
+  
+  
+  .services {
+    padding: 20px;
+    text-align: center; /* Centering box items */
+  }
+  
+  .boxes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .box {
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    flex: 0 0 300px; /* Set fixed width for each box */
+  }
+  
+  .box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  
+  .box h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+  }
+  
+  .box button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .box button:hover {
+    background-color: #0056b3;
+  }
+  
+  footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .footer {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .address,
+  .footer-2 {
+    flex: 1;
+    text-align: left;
+  }
+  
+  .footer-3 {
+    margin-top: 20px;
+  }
+  
+  .footer-3 span {
+    font-size: 14px;
+  }
+  
+  .footer-3 i {
+    margin-right: 5px;
+  }
+  
+  .email,
+  .phone,
+  .days,
+  .hours {
+    margin-bottom: 10px;
+  }
+  
+  .email i,
+  .phone i,
+  .days i,
+  .hours i {
+    margin-right: 10px;
+  }
+  
+  .two {
+    margin-left: 50px;
+  }
+  
+  /* Responsive Styles */
+  @media screen and (max-width: 768px) {
+    header {
+      padding: 10px;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    nav {
+      margin-top: 10px;
+    }
+  
+    nav a {
+      margin: 5px;
+    }
+  
+    .user {
+      margin-left: 0;
+      margin-top: 10px;
+    }
+  
+    .cover {
+      padding: 30px 0;
+    }
+  
+    .box {
+      margin: 20px 10px; /* Adjusted margin */
+    }
+  
+    .box h3 {
+      font-size: 16px;
+    }
+  
+    .price {
+      font-size: 16px;
+    }
+  
+    .box button {
+      padding: 8px 15px;
+      font-size: 14px;
+    }
+  
+    footer {
+      padding: 15px;
+    }
+  }
+  
